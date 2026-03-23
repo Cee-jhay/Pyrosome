@@ -1,0 +1,49 @@
+{
+  "trackedRequests": {
+    "1": {
+      "requestId": 1,
+      "category": "Sports",
+      "validFrom": 1773990316,
+      "deadline": 1774076656,
+      "reward": "1000000000000000000000",
+      "bondRequired": "500000000000000000000",
+      "request": "Who won the match Leverkusen vs asernal on 11th March 2026?",
+      "status": "FINALIZED",
+      "fetchAttempts": 0,
+      "myAnswerId": 0,
+      "resolvedAt": 1773990336,
+      "finalizationTime": 1773990636,
+      "isDisputed": false
+    },
+    "2": {
+      "requestId": 2,
+      "category": "Sports",
+      "validFrom": 1773990491,
+      "deadline": 1774076831,
+      "reward": "1000000000000000000000",
+      "bondRequired": "500000000000000000000",
+      "request": "Was Asernal vs Everton match a draw on March 14th?",
+      "status": "FINALIZED",
+      "fetchAttempts": 0,
+      "myAnswerId": 0,
+      "resolvedAt": 1773990505,
+      "finalizationTime": 1773990805,
+      "isDisputed": false
+    },
+    "3": {
+      "requestId": 3,
+      "category": "Weather",
+      "validFrom": 1773990641,
+      "deadline": 1774076981,
+      "reward": "1000000000000000000000",
+      "bondRequired": "500000000000000000000",
+      "request": "What is the weather in New York now?",
+      "status": "PROPOSED",
+      "fetchAttempts": 0,
+      "myAnswerId": 0,
+      "resolvedAt": 1773990671,
+      "finalizationTime": 1773990971,
+      "isDisputed": false
+    }
+  }
+}

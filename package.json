@@ -1,0 +1,44 @@
+{
+  "name": "pyrosome",
+  "version": "1.0.0",
+  "description": "Pyrosome – decentralized AI oracle protocol on Somnia",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "chat": "node agent/index.js",
+    "compile": "npx hardhat compile",
+    "test:hardhat": "npx hardhat test",
+    "deploy:somnia-testnet": "npx hardhat run scripts/deploy.js --network somnia-testnet",
+    "verify": "npx hardhat verify --network"
+  },
+  "keywords": [
+    "oracle",
+    "ai-agents",
+    "monad",
+    "blockchain",
+    "erc8004",
+    "openclaw",
+    "prediction-markets",
+    "uma",
+    "dispute-resolution"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@lighthouse-web3/sdk": "^0.4.4",
+    "@somnia-chain/reactivity": "^0.1.9",
+    "@somnia-chain/streams": "^0.12.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.10.0",
+    "form-data": "^4.0.0",
+    "openai": "^4.20.0",
+    "viem": "^2.9.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
